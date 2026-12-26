@@ -1,0 +1,6 @@
+datasets
+joblib
+numpy
+pandas
+pytest
+scikit-learn<1.12
