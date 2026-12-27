@@ -1,4 +1,4 @@
-# Fiduciward
+# Fiduciward: LLM guardrails for a banking chatbot
 
 Guardrails for a chatbot at a bank or lender. It checks every question before the model sees it and every answer before the customer does.
 
