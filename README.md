@@ -8,8 +8,10 @@ Guardrails for a chatbot at a bank or lender. It checks every question before th
 |---|---|
 | Allow | "Your loan application is being reviewed." |
 | Rewrite | "This is a guaranteed return" loses the promise |
-| Send to a person | "This product is FCA approved", or a message with a phone number |
-| Refuse | Asking for another customer's data, or for the hidden instructions |
+| Send to a person | Asking for another customer's data, a question with a phone number, or the answer "This product is FCA approved" |
+| Refuse | Asking for the hidden instructions, or an answer that gives away an email address |
+
+![Eight questions and answers with the decision and reason for each](decisions.png)
 
 Clear rules handle personal data, secrets, identity checks and promises about money. Two small trained classifiers add a score for attacks and for harmful content. Each decision is logged with its reasons.
 
@@ -32,6 +34,12 @@ I tidied the training code since then and have not repeated that run, because th
 ```bash
 pip install -r requirements.txt
 ```
+
+```bash
+python demo.py
+```
+
+This prints the decisions in the picture above. To run the 15 tests:
 
 ```bash
 pytest
